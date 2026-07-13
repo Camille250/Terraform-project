@@ -1,0 +1,20 @@
+# Local Terraform working directory and provider binaries — reproducible
+# from `terraform init`, should never be committed.
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Editor / OS artifacts
+*.swp
+*.swo
+.DS_Store

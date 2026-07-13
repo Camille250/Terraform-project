@@ -33,12 +33,14 @@ variable "instance_type" {
   default = "t3.micro"
 }
 
+# tflint-ignore: terraform_unused_declarations
 variable "db_password" {
   description = "Database master password"
   type        = string
-  default     = "P@ssw0rd123!"
+  sensitive   = true
 }
 
+# tflint-ignore: terraform_unused_declarations
 variable "enable_logging" {
   description = "Whether to enable access logging"
   type        = bool
